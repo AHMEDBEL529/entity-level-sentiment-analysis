@@ -1,0 +1,7 @@
+jupyter
+matplotlib
+pandas
+span-marker
+torch
+tqdm
+transformers
